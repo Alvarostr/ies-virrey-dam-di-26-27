@@ -21,7 +21,7 @@ import androidx.compose.ui.unit.dp
 
 @Composable
 fun MyRadioButton(modifier: Modifier = Modifier){
-    val options = listOf("Small", "Medium", "Large")
+    val options = listOf("Small", "Medium", "Large", "X-Large")
     var selected by rememberSaveable{ mutableStateOf("Medium") }
 
     Column(

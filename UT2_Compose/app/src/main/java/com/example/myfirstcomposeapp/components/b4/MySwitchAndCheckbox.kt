@@ -74,7 +74,7 @@ fun Toppings2(){
             TriStateCheckbox(
                 state = parentState,
                 onClick = {
-                    val newValue = parentState != ToggleableState.On
+                    val newValue = (parentState != ToggleableState.On)
                     cheese = newValue; bacon = newValue; onion = newValue
                 }
             )
