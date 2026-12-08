@@ -17,6 +17,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.material3.TextButton
+import com.example.myfirstcomposeapp.exercises.b4.ConfirmDialog
 
 @Composable
 fun DeleteScreen() {
@@ -53,22 +54,7 @@ fun DeleteScreen() {
         )
     }
 }
-@Composable
-//Making the AlertDialog with hoisting state.
-fun ConfirmDialog(
-    title: String,
-    message: String,
-    onConfirm: () -> Unit,
-    onDismiss: () -> Unit
-) {
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        title = { Text(title) },
-        text = { Text(message) },
-        confirmButton = { TextButton(onClick = onConfirm) { Text("Accept") } },
-        dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } }
-    )
-}
+
 
 
 
