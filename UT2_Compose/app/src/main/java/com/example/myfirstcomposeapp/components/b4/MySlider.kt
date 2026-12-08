@@ -19,12 +19,12 @@ fun VolumeSlider(){
     var volume by rememberSaveable { mutableStateOf(5f) }
 
     Column(modifier = Modifier.padding(16.dp)){
-        Text("Volume: ${volume.roundToInt()}")
+        Text("Volume: ${volume}")
         Slider(
             value = volume,
             onValueChange = {volume = it},
             valueRange = 0f..10f,
-            steps = 9
+            steps = 25
         )
 
     }

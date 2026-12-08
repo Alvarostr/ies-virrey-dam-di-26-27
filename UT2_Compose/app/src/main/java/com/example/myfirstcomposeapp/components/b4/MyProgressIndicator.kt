@@ -72,6 +72,6 @@ fun MyProgressIndicator2(modifier: Modifier = Modifier) {
 @Composable
 @Preview(showBackground = true)
 fun MyPreviewMyProgress(){
-    MyProgressIndicator()
-    //MyProgressIndicator2()
+    //MyProgressIndicator()
+    MyProgressIndicator2()
 }
